@@ -1,1 +1,2 @@
-YAMLファイルの共通部分をKustomizeで切り出す練習を行った
+EKS用mainfestファイルの共通部分をKustomizeで切り出す練習を行った
+環境ごとに異なる内容でEKSを起動できる
